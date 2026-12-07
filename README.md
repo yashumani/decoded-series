@@ -40,6 +40,7 @@ Each post shares some of the idea; the wiki shares the rest.
 ## Weekly Open-Source Roundup
 
 - [2026-11-29 — the week's top 5 open-source AI projects](weekly-oss-roundup-2026-11-29/README.md) — diagram-design, Firecrawl, MiniMind, OCRia-nano-1 and last30days-skill: what each one teaches, the traction evidence, and the check to run before you trust it.
+- [2026-12-06 — the week's top 3 open-source AI projects](weekly-oss-roundup-2026-12-06/README.md) — Qwen4-35B-A3B, OpenUI and Granite Docling V2 2B: what each one teaches, the traction evidence, and the check to run before you trust it.
 
 ## Principles
 
